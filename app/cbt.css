@@ -1,0 +1,18 @@
+.cbt{background:#eef3fb;color:#10264f;padding:96px 24px;scroll-margin-top:82px}
+.cbt-inner{max-width:1100px;margin:auto}
+.cbt h2{margin:0;font:800 clamp(40px,7vw,80px)/1.05 Manrope,sans-serif;letter-spacing:-.04em}
+.cbt p{max-width:560px;color:#55668a;font-size:17px;line-height:1.75}
+.cbt-open{display:inline-block;background:#154089;color:#fff;padding:13px 24px;border-radius:10px;font-size:13px;font-weight:700}
+.cbt ol{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;list-style:none;padding:0;margin:56px 0}
+.cbt li{border-top:3px solid #e8820c;padding-top:14px;color:#55668a;font-size:14px;line-height:1.7}
+.cbt li b{display:block;color:#10264f;font-size:17px;margin-bottom:6px}
+.cbt-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cbt-shots button{padding:0;border:0;background:none;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.cbt-shots img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:top;border-radius:14px;border:2px solid #d3def2}
+.cbt-shots button:hover img{border-color:#e8820c}
+.cbt-shots span{display:block;margin-top:8px;font-size:13px}
+.cbt dialog{border:0;padding:10px;border-radius:14px;max-width:94vw;text-align:center}
+.cbt dialog::backdrop{background:#000d}
+.cbt dialog img{display:block;max-width:100%;max-height:82vh;margin:0 auto 8px}
+.cbt dialog button{background:#154089;color:#fff;border:0;border-radius:8px;padding:8px 20px;cursor:pointer}
+@media(max-width:850px){.cbt{padding:72px 6%;scroll-margin-top:68px}.cbt ol,.cbt-shots{grid-template-columns:1fr}}

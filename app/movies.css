@@ -1,0 +1,20 @@
+.mv{background:#e8eae3;color:#303a36;padding:96px 24px;scroll-margin-top:82px}
+.mv-inner{max-width:1100px;margin:auto}
+.mv h2{margin:0;font:800 clamp(44px,8vw,96px)/1.05 Manrope,sans-serif;letter-spacing:-.05em}
+.mv p{max-width:560px;color:#5f6b62;font-size:17px;line-height:1.75}
+.mv-code{display:inline-block;background:#465f4b;color:#f4f3ec;padding:13px 24px;border-radius:12px;font-size:13px;font-weight:700}
+.mv ol{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none;padding:0;margin:56px 0}
+.mv li{border-top:3px solid #64836b;padding-top:14px;color:#5f6b62;font-size:14px;line-height:1.7}
+.mv li b{display:block;color:#303a36;font-size:17px;margin-bottom:6px}
+.mv-screens,.mv-insights{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.mv-insights{grid-template-columns:repeat(4,1fr)}
+.mv button{font:inherit;color:inherit;cursor:pointer}
+.mv-screens button,.mv-insights button{padding:0;border:0;background:none;text-align:left}
+.mv-screens img,.mv-insights img{display:block;width:100%;border-radius:14px;border:2px solid #cdd3c7}
+.mv button:hover img{border-color:#465f4b}
+.mv span{display:block;margin-top:8px;font-size:13px}
+.mv dialog{border:0;padding:10px;border-radius:14px;max-width:94vw;text-align:center}
+.mv dialog::backdrop{background:#000d}
+.mv dialog img{display:block;max-width:100%;max-height:82vh;margin:0 auto 8px}
+.mv dialog button{background:#465f4b;color:#fff;border:0;border-radius:8px;padding:8px 20px}
+@media(max-width:850px){.mv{padding:72px 6%;scroll-margin-top:68px}.mv ol,.mv-screens{grid-template-columns:1fr}.mv-insights{grid-template-columns:1fr 1fr}}

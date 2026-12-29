@@ -1,0 +1,17 @@
+.bda{background:#0f1a36;color:#fff;padding:96px 24px;scroll-margin-top:82px}
+.bda-inner{max-width:1100px;margin:auto}
+.bda h2{margin:0;font:800 clamp(40px,7vw,80px)/1.05 Manrope,sans-serif;letter-spacing:-.04em}
+.bda p{max-width:560px;color:#b7c0d8;font-size:17px;line-height:1.75}
+.bda-open{display:inline-block;background:#f5b800;color:#14203f;padding:13px 24px;border-radius:9px;font-size:13px;font-weight:700}
+.bda ol{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none;padding:0;margin:56px 0}
+.bda li{border-top:3px solid #f5b800;padding-top:14px;color:#b7c0d8;font-size:14px;line-height:1.7}
+.bda li b{display:block;color:#fff;font-size:17px;margin-bottom:6px}
+.bda-shots{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.bda-shots button{padding:0;border:2px solid #ffffff1f;border-radius:14px;overflow:hidden;background:none;cursor:pointer}
+.bda-shots button:hover{border-color:#f5b800}
+.bda-shots img{display:block;width:100%;aspect-ratio:16/11;object-fit:cover;object-position:top}
+.bda dialog{border:0;padding:10px;border-radius:14px;background:#182650;max-width:94vw;text-align:center}
+.bda dialog::backdrop{background:#000d}
+.bda dialog img{display:block;max-width:100%;max-height:82vh;margin:0 auto 8px}
+.bda dialog button{background:#f5b800;border:0;border-radius:8px;padding:8px 20px;cursor:pointer}
+@media(max-width:760px){.bda{padding:72px 6%;scroll-margin-top:68px}.bda ol,.bda-shots{grid-template-columns:1fr}}

@@ -215,6 +215,7 @@ export default function Home() {
           <li><span>💼</span><b>3+ Years</b>Teaching &amp; Building</li>
           <li><span>▦</span><b>5+ Projects</b>Completed</li>
           <li><span>🎓</span><b>B.Sc. Computer</b>Science</li>
+          <li><span>📜</span><b>2 Certifications</b>ML/AI, Python &amp; Data Science · GlobalTech</li>
         </ul>
       </section>
 

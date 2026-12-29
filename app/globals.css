@@ -37,7 +37,7 @@ footer{background:var(--navy);color:#bdb8e8;text-align:center;padding:22px;font-
 .app .study li{border-color:var(--v2)}
 .app .study section a[target]{background:linear-gradient(100deg,var(--v2),var(--v));color:#fff;border:0;border-radius:30px}
 .app .study [aria-pressed=true]{background:var(--v);color:#fff;border-color:var(--v)}
-@media(max-width:1100px){.hero{grid-template-columns:1fr 1fr}.facts{grid-column:1/-1;grid-template-columns:repeat(3,1fr);margin:0 0 20px}.split{grid-template-columns:1fr;gap:30px}.three{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.hero{grid-template-columns:1fr 1fr}.facts{grid-column:1/-1;grid-template-columns:repeat(2,1fr);margin:0 0 20px}.split{grid-template-columns:1fr;gap:30px}.three{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.nav{flex-wrap:wrap;gap:10px}.nav nav{order:5;width:100%;gap:0;justify-content:space-between;font-size:12px}.nav nav a{padding:6px 8px}.gh{margin-left:auto;border:0;padding:0}.hero{grid-template-columns:1fr;padding-top:150px}.facts{grid-template-columns:1fr}.two,.three{grid-template-columns:1fr}h1 em{white-space:normal}}
 
 /* skills, card actions, contact */

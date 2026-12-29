@@ -199,6 +199,7 @@ export default function Home() {
       <header className="nav">
         <a className="brand" href="#home"><b>EO</b>Evans Ogbeide</a>
         <nav aria-label="Main">{nav.map(([label, id]) => <a key={id} href={id} className={active === id ? "on" : ""} onClick={() => setActive(id)}>{label}</a>)}</nav>
+        <img src="/kiba_pic.jpg" alt="Kiba" style={{ width: 40, height: 40, borderRadius: "50%", objectFit: "cover", marginLeft: "auto" }} />
       </header>
 
       <section className="hero" id="home">

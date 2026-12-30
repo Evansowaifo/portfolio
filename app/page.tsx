@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { FaEnvelope, FaGithub, FaLinkedinIn, FaPhone } from "react-icons/fa6";
 import Lyrimod from "./lyrimod";
+import InquiryBot from "./inquiry-bot";
 import FrostGuard from "./frostguard";
 import Bda from "./bda";
 import VisualRecord from "./visual-record";
@@ -100,6 +101,18 @@ const projects: Project[] = [
     live: "https://github.com/Evansowaifo/cybersecurity-fake-news-header/"
   },
   {
+    name: "GlobalTech Inquiry Bot",
+    category: "Machine Learning · NLP",
+    status: "Completed",
+    description: "A chat assistant that answers questions about GlobalTech’s courses, fees and services from its own knowledge base.",
+    technologies: ["Python", "RAG", "FAISS", "Sentence Transformers", "Streamlit"],
+    accent: "violet",
+    mediaType: "image",
+    mediaFile: "/projects/inquiry-bot/start.png",
+    demo: "#inquiry-bot",
+    live: "https://globaltech-inquiry-chatbot-by-evans.streamlit.app/"
+  },
+  {
     name: "Movie Recommendation",
     category: "Machine Learning",
     status: "Completed",
@@ -154,7 +167,7 @@ const contacts = [
 ];
 const studies: Record<string, () => JSX.Element> = {
   "#lyrimod": Lyrimod, "#frostguard": FrostGuard, "#bda": Bda, "#visual-record": VisualRecord, "#fake-news": FakeNews,
-  "#cbt": Cbt, "#movies": Movies, "#military": Military, "#surveillance": Surveillance,
+  "#cbt": Cbt, "#inquiry-bot": InquiryBot, "#movies": Movies, "#military": Military, "#surveillance": Surveillance,
 };
 export default function Home() {
   const [active, setActive] = useState("");
